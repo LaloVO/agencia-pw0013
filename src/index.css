@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Good Choice — verde vibrante sobre fondo claro */
+    --background: 120 20% 97%;
+    --foreground: 120 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 30% 10%;
+
+    /* Verde Good Choice #5BBF2A → hsl(97 63% 45%) */
+    --primary: 97 63% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 120 15% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 120 10% 90%;
+    --muted-foreground: 120 10% 45%;
+
+    --accent: 97 63% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 120 10% 88%;
+    --input: 120 10% 88%;
+    --ring: 97 63% 45%;
+
+    --radius: 0.5rem;
+
+    --shadow-elegant: 0 10px 40px -10px hsl(120 30% 10% / 0.15);
+    --shadow-card: 0 4px 20px -4px hsl(120 30% 10% / 0.1);
+
+    --sidebar-background: 120 20% 97%;
+    --sidebar-foreground: 120 30% 10%;
+    --sidebar-primary: 97 63% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 120 10% 90%;
+    --sidebar-accent-foreground: 120 30% 10%;
+    --sidebar-border: 120 10% 88%;
+    --sidebar-ring: 97 63% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans;
+  }
+
+  ::selection {
+    background: #5BBF2A;
+    color: #fff;
+  }
+}
+
+@layer components {
+  .luxury-container {
+    @apply max-w-[90rem] mx-auto px-6 md:px-12;
+  }
+
+  .gc-container {
+    @apply max-w-[90rem] mx-auto px-6 md:px-12;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .reveal-up {
+    @apply opacity-0 translate-y-[60px] transition-all duration-[1200ms];
+    transition-timing-function: cubic-bezier(0.2, 1, 0.3, 1);
+  }
+
+  .reveal-active {
+    @apply opacity-100 translate-y-0;
+  }
+
+  .image-zoom {
+    @apply transition-transform;
+    transition-duration: 1500ms;
+  }
+
+  .group:hover .image-zoom {
+    @apply scale-105;
+  }
+}
