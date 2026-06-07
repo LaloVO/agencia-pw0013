@@ -7,7 +7,7 @@ const AdvisoraStrip = () => {
   const [visible, setVisible] = useState(false);
   const { user } = useSiteUser();
 
-  const phone = user?.telefono_usuario?.replace(/\D/g, '') ?? '5218001234567';
+  const phone = user?.telefono_usuario?.replace(/\D/g, '') ?? '5210000000000';
   const nombre = user?.nombre_usuario ?? 'Tu Asesora';
   const foto = user?.imagen_perfil_usuario;
 
@@ -60,7 +60,7 @@ const AdvisoraStrip = () => {
           <div className="space-y-1">
             <p className="font-sans font-extrabold text-base text-white">{nombre}</p>
             <p className="font-sans text-xs text-[#5BBF2A] uppercase tracking-widest font-medium">
-              Asesora Inmobiliaria • Good Choice Bienes Raíces
+              Asesora Inmobiliaria • Agencia
             </p>
           </div>
 
@@ -74,7 +74,7 @@ const AdvisoraStrip = () => {
 
           {/* CTA */}
           <a
-            href={`https://wa.me/${phone}?text=${encodeURIComponent('Hola, me interesa recibir asesoría inmobiliaria de Good Choice Bienes Raíces.')}`}
+            href={`https://wa.me/${phone}?text=${encodeURIComponent('Hola, me interesa recibir asesoría inmobiliaria de Agencia.')}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl bg-[#5BBF2A] text-white font-sans font-bold text-sm hover:bg-[#4AAF1F] active:scale-95 transition-all duration-200 shadow-lg"

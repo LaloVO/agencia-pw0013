@@ -22,7 +22,7 @@ const Footer = () => {
               </div>
               <div className="w-px h-8 bg-[#5BBF2A]" />
               <div className="flex flex-col leading-tight">
-                <span className="font-sans font-extrabold text-base text-white leading-tight">Good Choice</span>
+                <span className="font-sans font-extrabold text-base text-white leading-tight">Agencia</span>
                 <span className="font-sans text-[10px] text-[#5BBF2A] uppercase tracking-[0.2em]">Bienes Raíces</span>
               </div>
             </Link>
@@ -32,7 +32,7 @@ const Footer = () => {
             </p>
 
             <div className="flex gap-3">
-              <a href="https://www.facebook.com/profile.php?id=100071129507853" target="_blank" rel="noopener noreferrer"
+              <a href="#" target="_blank" rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center hover:bg-[#5BBF2A] hover:border-[#5BBF2A] transition-all duration-300 text-white" aria-label="Facebook">
                 <Facebook className="w-4 h-4" />
               </a>
@@ -76,10 +76,10 @@ const Footer = () => {
                 <MessageCircle className="w-4 h-4 text-[#5BBF2A]" />
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:contacto@goodchoicebr.com"
+              <a href="mailto:contacto@agencia.com"
                 className="flex items-center gap-3 hover:text-[#5BBF2A] transition-colors duration-300">
                 <Mail className="w-4 h-4 text-[#5BBF2A]" />
-                <span>contacto@goodchoicebr.com</span>
+                <span>contacto@agencia.com</span>
               </a>
               <div className="flex items-center gap-3">
                 <MapPin className="w-4 h-4 text-[#5BBF2A] shrink-0" />
@@ -91,7 +91,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-14 pt-8 border-t border-white/5 text-[10px] text-neutral-600 uppercase tracking-widest flex flex-col sm:flex-row justify-between gap-4">
-          <span>© 2026 Good Choice Bienes Raíces • Todos los derechos reservados</span>
+          <span>© 2026 Agencia • Todos los derechos reservados</span>
           <span>Aviso de Privacidad</span>
         </div>
       </div>

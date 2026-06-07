@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Phone, MessageSquare, ArrowUpRight } from 'lucide-react';
 
-const YolandaProfileSection = () => {
+const AgentProfileSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -40,7 +40,7 @@ const YolandaProfileSection = () => {
               <div className="absolute inset-0 border border-white/20 rounded-3xl z-10 pointer-events-none" />
               <img
                 src="/yolanda-profile.png"
-                alt="Yolanda Morales"
+                alt="Asesor Demo"
                 className="w-full h-[460px] md:h-[560px] object-cover transition-transform duration-1000 ease-out group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#2E251E]/60 via-transparent to-transparent z-5" />
@@ -48,7 +48,7 @@ const YolandaProfileSection = () => {
               {/* Overlaid minimal tag */}
               <div className="absolute bottom-6 left-6 z-10 bg-white/40 backdrop-blur-md border border-white/30 px-6 py-3 rounded-full">
                 <span className="font-serif italic text-xs md:text-sm text-[#2E251E] font-medium">
-                  Yolanda Morales Asesora
+                  Asesor Demo Asesora
                 </span>
               </div>
             </div>
@@ -135,4 +135,4 @@ const YolandaProfileSection = () => {
   );
 };
 
-export default YolandaProfileSection;
+export default AgentProfileSection;

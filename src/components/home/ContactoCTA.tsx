@@ -4,8 +4,8 @@ import { MessageCircle, Search } from 'lucide-react';
 
 const ContactoCTA = () => {
   const { user } = useSiteUser();
-  const phone = user?.telefono_usuario?.replace(/\D/g, '') ?? '5218001234567';
-  const msg = encodeURIComponent('Hola, me interesa recibir asesoría inmobiliaria con Good Choice Bienes Raíces.');
+  const phone = user?.telefono_usuario?.replace(/\D/g, '') ?? '5210000000000';
+  const msg = encodeURIComponent('Hola, me interesa recibir asesoría inmobiliaria con Agencia.');
 
   return (
     <section className="bg-[#5BBF2A] py-20 px-6 md:px-12">

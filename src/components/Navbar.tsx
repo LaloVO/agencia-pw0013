@@ -38,7 +38,7 @@ const Navbar = () => {
             : 'bg-transparent border-transparent'
         }`}
       >
-        {/* Logo Good Choice */}
+        {/* Logo Agencia */}
         <Link to="/" className="flex items-center gap-2.5 z-50 select-none">
           <div className="w-8 h-8 bg-[#5BBF2A] rounded-lg flex items-center justify-center shrink-0">
             <HouseIcon />
@@ -46,7 +46,7 @@ const Navbar = () => {
           <div className="w-px h-7 bg-[#5BBF2A]" />
           <div className="flex flex-col leading-tight">
             <span className={`font-sans font-extrabold text-sm leading-tight tracking-tight ${onDark ? 'text-white' : 'text-[#111A0A]'}`}>
-              Good Choice
+              Agencia
             </span>
             <span className="font-sans font-medium text-[10px] leading-none tracking-[0.2em] uppercase text-[#5BBF2A]">
               Bienes Raíces
@@ -109,7 +109,7 @@ const Navbar = () => {
             </div>
             <div className="w-px h-8 bg-[#5BBF2A]" />
             <div className="flex flex-col leading-tight">
-              <span className="font-sans font-extrabold text-lg text-[#111A0A]">Good Choice</span>
+              <span className="font-sans font-extrabold text-lg text-[#111A0A]">Agencia</span>
               <span className="font-sans text-xs text-[#5BBF2A] uppercase tracking-[0.2em]">Bienes Raíces</span>
             </div>
           </div>

@@ -30,7 +30,7 @@ const PhilosophySection = () => {
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
           
-          {/* Columna Izquierda: Editorial Dark Card de Yolanda Morales (5 columnas) */}
+          {/* Columna Izquierda: Editorial Dark Card de Asesor Demo (5 columnas) */}
           <div 
             className={`lg:col-span-5 bg-[#2E251E] text-[#FAF7F2] p-8 md:p-12 rounded-[2.5rem] shadow-elegant flex flex-col justify-between relative overflow-hidden transition-all duration-1000 transform ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
@@ -66,7 +66,7 @@ const PhilosophySection = () => {
                   YM
                 </div>
                 <div>
-                  <h4 className="font-sans font-bold text-xs tracking-wider uppercase text-white">Yolanda Morales</h4>
+                  <h4 className="font-sans font-bold text-xs tracking-wider uppercase text-white">Asesor Demo</h4>
                   <span className="text-[10px] text-[#FAF7F2]/60 block font-light">Asesor Inmobiliario Profesional</span>
                 </div>
               </div>

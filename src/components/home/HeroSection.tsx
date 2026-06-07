@@ -98,7 +98,7 @@ const HeroSection = () => {
         <div className={`inline-flex items-center gap-2 mb-5 transition-all duration-700 delay-100 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
           <div className="w-2 h-2 rounded-full bg-[#5BBF2A] animate-pulse" />
           <span className="font-sans text-xs font-semibold tracking-[0.3em] uppercase text-[#5BBF2A]">
-            Good Choice Bienes Raíces
+            Agencia
           </span>
         </div>
 

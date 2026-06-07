@@ -6,7 +6,7 @@
 
 @layer base {
   :root {
-    /* Good Choice — verde vibrante sobre fondo claro */
+    /* Agencia — verde vibrante sobre fondo claro */
     --background: 120 20% 97%;
     --foreground: 120 30% 10%;
 
@@ -16,7 +16,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 120 30% 10%;
 
-    /* Verde Good Choice #5BBF2A → hsl(97 63% 45%) */
+    /* Verde Agencia #5BBF2A → hsl(97 63% 45%) */
     --primary: 97 63% 45%;
     --primary-foreground: 0 0% 100%;
 

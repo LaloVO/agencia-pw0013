@@ -12,10 +12,10 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Good Choice Bienes Raíces | Tu Elección Correcta</title>
+        <title>Agencia | Tu Elección Correcta</title>
         <meta
           name="description"
-          content="Encuentra tu hogar ideal con Good Choice Bienes Raíces. Compra, renta y asesoría hipotecaria con la guía de una experta comprometida con tu tranquilidad."
+          content="Encuentra tu hogar ideal con Agencia. Compra, renta y asesoría hipotecaria con la guía de una experta comprometida con tu tranquilidad."
         />
       </Helmet>
 
